@@ -31,6 +31,7 @@ Please **check the license** before using any assets in your project and **credi
 
 - [OpenGameArt](https://opengameart.org/) (2D + 3D)
 - [Kenney](https://www.kenney.nl/assets) (2D + 3D)
+- [SpriteAI.io free sprites](https://spriteai.io/free-sprite-sheets) (2D character animations, PNG and atlas JSON, CC BY 4.0)
 - [itch.io](https://itch.io/game-assets/free)
 - [ambientCG](https://ambientcg.com/) (3D)
 - [Textures.com](https://www.textures.com/) (Textures)
