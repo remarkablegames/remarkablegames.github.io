@@ -47,7 +47,7 @@ Or download for desktop:
 ## Credits
 
 - Photos from [Lorem Picsum](https://picsum.photos/)
-- Sound effects from [websfx](https://github.com/remarkablemark/websfx)
+- Sound effects from [websfx]({% post_url 2026/2026-10-04-websfx %})
 
 ## Background
 

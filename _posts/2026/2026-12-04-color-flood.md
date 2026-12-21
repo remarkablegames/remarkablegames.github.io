@@ -52,6 +52,6 @@ Your territory starts in the top-left corner. Pick a color to expand your territ
 
 ## Credits
 
-- Sound effects from [websfx](https://github.com/remarkablemark/websfx)
+- Sound effects from [websfx]({% post_url 2026/2026-10-04-websfx %})
 
 Check out the source code on [GitHub](https://github.com/remarkablegames/color-flood) and give the game a play!

@@ -51,7 +51,7 @@ Or download for desktop:
 
 ## Credits
 
-- Sound effects from [websfx](https://github.com/remarkablemark/websfx)
+- Sound effects from [websfx]({% post_url 2026/2026-10-04-websfx %})
 
 ## Background
 
